@@ -28,8 +28,8 @@ function App() {
 
   <a
     className="button-dark"
-    href="/resume.pdf"
-    download="Abul_Hasan_Resume.pdf"
+    href="/Hasan_developer.pdf"
+    download="Hasan_developer.pdf"
   >
     DOWNLOAD RESUME <Download size={16} />
   </a>
