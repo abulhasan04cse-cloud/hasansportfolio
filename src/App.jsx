@@ -5,7 +5,7 @@ import SectionHeading from './components/SectionHeading'
 import ProjectCard from './components/ProjectCard'
 import ContactForm from './components/ContactForm'
 import { profile, projects, experience, toolGroups, notes } from './data'
-import profileImage from './assets/ah.png'
+import profileImage from './assets/ah.jpeg'
 const icons = [Code2, Braces, Database, Terminal]
 
 function App() {
